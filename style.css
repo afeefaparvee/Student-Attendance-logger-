@@ -1,0 +1,180 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2,#6dd5ed);
+    padding:10px;
+}
+
+.container{
+    width:90%;
+    max-width:850px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:20px;
+    color:white;
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+label{
+    font-size:17px;
+    font-weight:bold;
+}
+
+input[type="date"]{
+    width:100%;
+    margin-top:10px;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+th{
+    background:rgba(255,255,255,0.25);
+    padding:12px;
+    font-size:18px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+tr:hover{
+    background:rgba(255,255,255,0.1);
+}
+
+input[type="checkbox"]{
+    width:18px;
+    height:18px;
+    accent-color:#00ff99;
+}
+
+button{
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+#message{
+    text-align:center;
+    margin-top:15px;
+    color:#7CFC00;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.summary{
+    margin-top:25px;
+}
+
+.summary h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:180px;
+    padding:18px;
+    border-radius:18px;
+    text-align:center;
+    color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.card span{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.present-card{
+    background:linear-gradient(135deg,#00c853,#69f0ae);
+}
+
+.absent-card{
+    background:linear-gradient(135deg,#d50000,#ff5252);
+}
+
+.total-card{
+    background:linear-gradient(135deg,#2962ff,#82b1ff);
+}
+
+#attendanceRecord{
+    margin-top:20px;
+}
+
+@media(max-width:768px){
+
+    .container{
+        width:95%;
+        padding:15px;
+    }
+
+    h1{
+        font-size:25px;
+    }
+
+    .card{
+        width:100%;
+    }
+
+    th,td{
+        font-size:14px;
+        padding:10px;
+    }
+
+    button{
+        font-size:15px;
+    }
+}

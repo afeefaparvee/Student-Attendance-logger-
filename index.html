@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Logger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Student Attendance Logger</h1>
+
+    <div class="date-section">
+        <label>Select Date</label>
+        <input type="date" id="date">
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Present</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentGrid">
+            <!-- Students will be added automatically -->
+        </tbody>
+
+    </table>
+
+    <button onclick="saveAttendance()">
+        💾 Save Attendance
+    </button>
+
+    <button onclick="window.location.href='attendance.html'">
+        📋 View Attendance
+    </button>
+
+    <p id="message"></p>
+
+    <div class="summary">
+
+        <h2>Attendance Summary</h2>
+
+        <div class="card-container">
+
+            <div class="card present-card">
+                <h3>✅ Present</h3>
+                <span id="presentCount">0</span>
+            </div>
+
+            <div class="card absent-card">
+                <h3>❌ Absent</h3>
+                <span id="absentCount">0</span>
+            </div>
+
+            <div class="card total-card">
+                <h3>👥 Total Students</h3>
+                <span id="totalCount">0</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
